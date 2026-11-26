@@ -1,0 +1,6 @@
+areconx
+areconx.exe
+*.json
+results/
+.env
+.DS_Store
